@@ -1,0 +1,42 @@
+
+# Composer
+/vendor/
+/composer.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# PHPUnit
+.phpunit.cache/
+.phpunit.result.cache
+
+# Laravel / testing artifacts
+.phpunit-watcher.yml
+coverage/
+build/
+
+# Node (if package uses frontend assets)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
