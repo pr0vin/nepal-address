@@ -1,4 +1,4 @@
-# paradox/nepal-address
+# parad0x/nepal-address
 
 A Laravel package for Nepal's province, district and local-level (municipality) data, with a cascading Province → District → Municipality picker and optional ward selection.
 
@@ -10,7 +10,7 @@ A Laravel package for Nepal's province, district and local-level (municipality) 
 ## Installation
 
 ```bash
-composer require paradox/nepal-address
+composer require parad0x/nepal-address
 php artisan migrate
 php artisan db:seed --class="Paradox\\NepalAddress\\Database\\Seeders\\NepalAddressSeeder"
 ```
