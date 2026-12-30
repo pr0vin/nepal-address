@@ -12,7 +12,7 @@ A Laravel package for Nepal's province, district and local-level (municipality) 
 ```bash
 composer require parad0x/nepal-address
 php artisan migrate
-php artisan db:seed --class="Paradox\\NepalAddress\\Database\\Seeders\\NepalAddressSeeder"
+php artisan db:seed --class="Paradox\NepalAddress\Database\Seeders\NepalAddressSeeder"
 ```
 
 Publish config if you want to change the route prefix or disable package routes:
